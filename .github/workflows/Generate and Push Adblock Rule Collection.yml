@@ -33,7 +33,7 @@ jobs:
       # 步骤 1: 签出仓库代码
       - name: Checkout repository
         # 【保留】按照您的要求，使用 v6 稳定版
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           # 【关键】使用个人访问令牌 (PAT_TOKEN) 进行签出，确保有写入权限
           token: ${{ secrets.PAT_TOKEN }}
