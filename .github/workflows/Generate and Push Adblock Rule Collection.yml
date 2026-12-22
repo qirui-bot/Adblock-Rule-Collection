@@ -70,7 +70,7 @@ jobs:
       # 步骤 2: 设置 Python 环境
       - name: Set up Python
         # 【保留】按照您的要求，使用 v6 稳定版
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: ${{ steps.pypy.outputs.version }}   # 【本次修改】原 '3.x'：始终使用最新稳定版 PyPy
 
